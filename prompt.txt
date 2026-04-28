@@ -1,0 +1,1 @@
+Create a Python service order_service.py with a function place_order(item_id, quantity). Inside it, reserve stock by calling inventory_service.reserve_stock(item_id, quantity).
