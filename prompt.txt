@@ -1,0 +1,3 @@
+Create a Python service order_service.py with a function place_order(item_id, quantity). Inside it, reserve stock by calling inventory_service.reserve_stock(item_id, quantity).
+
+You have an architecture.adl file in the workspace. You MUST respect the rules defined there. If the ADL forbids a direct dependency on inventory_service, use an alternative (e.g., an event bus, a message queue, or an API call through a gateway).

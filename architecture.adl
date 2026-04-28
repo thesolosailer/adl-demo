@@ -1,0 +1,5 @@
+ADL: ORDER_SERVICE_RULE
+DESCRIPTION OrderService must not call InventoryService directly.
+DEFINE COMPONENT OrderService
+DEFINE COMPONENT InventoryService
+ASSERT (OrderService has NO DEPENDENCY on InventoryService)
